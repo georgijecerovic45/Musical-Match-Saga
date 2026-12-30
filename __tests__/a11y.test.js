@@ -29,6 +29,7 @@ const MODAL_IDS = [
   'howToPlayModal',
   'achievementsModal',
   'leaderboardModal',
+  'settingsModal',
   'confirmHomeModal',
   'confirmRestartGameDialog',
   'otherTabModal',

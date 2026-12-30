@@ -26,7 +26,9 @@ import {
   leaveForOtherTab,
   restartTimerForLevel,
   autoSaveProgress,
-  saveZenBest
+  saveZenBest,
+  showSettings,
+  hideSettings
 } from './gameController.js';
 import { STORAGE_KEY, getTimerMode, canSave, saveGameProgress, loadGameProgress } from './storage.js';
 import { reportSaveFailureOnce } from './saveFailureNotice.js';
@@ -234,6 +236,19 @@ function bindEvents() {
   if (dom.leaderboardModal) {
     dom.leaderboardModal.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') { hideLeaderboard(); }
+    });
+  }
+
+  // Settings modal events
+  if (dom.settingsBtn) {
+    dom.settingsBtn.addEventListener('click', showSettings);
+  }
+  if (dom.closeSettings) {
+    dom.closeSettings.addEventListener('click', hideSettings);
+  }
+  if (dom.settingsModal) {
+    dom.settingsModal.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { hideSettings(); }
     });
   }
 

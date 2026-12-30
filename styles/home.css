@@ -959,3 +959,38 @@ body:has(.home-active.container:not(.game-active)) {
     padding: 10px 12px;
   }
 }
+
+/* Settings cog in the top-right corner of the home screen (#660). It sits in
+   the page flow, so a second button (the language button) can join the row. */
+.home-settings-row {
+  display: flex;
+  justify-content: flex-end;
+  align-self: stretch;
+  gap: 8px;
+  margin-bottom: -36px;
+}
+
+.settings-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border: none;
+  background: none;
+  color: var(--color-primary-dark);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .settings-button:hover {
+    background: var(--color-primary-soft);
+  }
+}
+
+.settings-button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
