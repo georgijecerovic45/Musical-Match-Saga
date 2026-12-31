@@ -203,6 +203,18 @@ export function hideLeaderboard() {
   dom.leaderboardBtn?.focus();
 }
 
+// Opens the Settings dialog and moves focus to its close button.
+export function showSettings() {
+  showElement(dom.settingsModal);
+  dom.closeSettings?.focus();
+}
+
+// Closes the Settings dialog and returns focus to the button that opened it.
+export function hideSettings() {
+  hideElement(dom.settingsModal);
+  dom.settingsBtn?.focus();
+}
+
 // moveFocus is false when the menu is only being refreshed (page load, or a
 // change from another tab) and the player has not left anything behind.
 export function showMenu({ moveFocus = true } = {}) {

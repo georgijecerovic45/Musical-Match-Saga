@@ -8,6 +8,7 @@ export const continueDetail = document.getElementById('continueDetail');
 export const restartGameBtn = document.getElementById('restartGameBtn');
 export const howToPlayBtn = document.getElementById('howToPlayBtn');
 export const leaderboardBtn = document.getElementById('leaderboardBtn');
+export const settingsBtn = document.getElementById('settingsBtn');
 export const homeBtn = document.getElementById('homeBtn');
 export const container = document.querySelector('.container');
 export const heading = document.querySelector('h1');
@@ -71,6 +72,10 @@ export const closeLeaderboard = document.getElementById('closeLeaderboard');
 export const leaderboardTable = document.getElementById('leaderboardTable');
 export const leaderboardBody = document.getElementById('leaderboardBody');
 export const leaderboardEmpty = document.getElementById('leaderboardEmpty');
+
+// Settings modal
+export const settingsModal = document.getElementById('settingsModal');
+export const closeSettings = document.getElementById('closeSettings');
 
 // Game over modal
 export const gameOverModal = document.getElementById('gameOverModal');
