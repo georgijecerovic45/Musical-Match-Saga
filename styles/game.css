@@ -9,14 +9,16 @@
   --board-min-size: 208px;
   --board-gap: 4px;
   --board-padding: 6px;
-  --board-bg: #d8cef2;
+  --board-bg: #ffffff;
   --tile-border: rgba(45, 27, 105, 0.22);
-  --tile-violin: #f472b6;
-  --tile-piano: #bae6fd;
-  --tile-trumpet: #fef9c3;
-  --tile-drum: #28c788;
-  --tile-saxophone: #747ef5;
-  --tile-musicalnote: #fdba74;
+  /* Soft pastels from before PR #484 (#496). Piano is a little bluer than
+     before so it no longer looks the same as musical note. */
+  --tile-violin: #ffe5ec;
+  --tile-piano: #dcebff;
+  --tile-trumpet: #fff9e5;
+  --tile-drum: #e5fff0;
+  --tile-saxophone: #f3e5ff;
+  --tile-musicalnote: #f0f0ff;
   --swap-duration: 180ms;
   --match-clear-duration: 200ms;
   --tile-drop-duration: 240ms;
@@ -82,7 +84,7 @@
   user-select: none;
   -webkit-user-select: none;
   background-color: var(--board-bg);
-  border: 2px solid #b9a8e8;
+  border: 2px solid #d6c8f7;
   border-radius: 22px;
 }
 

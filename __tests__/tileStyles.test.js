@@ -30,10 +30,16 @@ describe('tile colour and board separation styles', () => {
     expect(css).toMatch(new RegExp(`${cls}\\s*\\{[^}]*background:\\s*var\\(${varName}\\)`));
   });
 
-  test('separates tiles from the board with a tinted board background and tile borders', () => {
-    const boardRule = css.match(/#gameBoard\s*\{([^}]*)\}/);
-    expect(boardRule).not.toBeNull();
-    expect(boardRule[1]).not.toMatch(/background-color:\s*#fff\b/);
+  test('uses the soft pastel tiles and the white board with a light border (#496)', () => {
+    const rootMatch = css.match(/:root\s*\{([^}]*)\}/);
+    const pastels = ['#ffe5ec', '#dcebff', '#fff9e5', '#e5fff0', '#f3e5ff', '#f0f0ff'];
+    const declared = [...rootMatch[1].matchAll(/--tile-[a-z]+:\s*(#[0-9a-fA-F]{6})/g)].map((m) => m[1]);
+    expect(declared.sort()).toEqual([...pastels].sort());
+    expect(rootMatch[1]).toMatch(/--board-bg:\s*#ffffff/);
+    expect(css).toMatch(/#gameBoard\s*\{[^}]*border:\s*2px solid #d6c8f7/);
+  });
+
+  test('separates tiles from the board with tile borders', () => {
 
     const cellRule = css.match(/\.cell\s*\{([^}]*)\}/);
     expect(cellRule).not.toBeNull();
